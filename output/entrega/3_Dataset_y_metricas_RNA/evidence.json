@@ -1,0 +1,2398 @@
+{
+ "nn_train_s": 0.55,
+ "nn": {
+  "split_maps": {
+   "train": [
+    2,
+    10,
+    3,
+    12,
+    0,
+    4,
+    7,
+    5,
+    16,
+    13
+   ],
+   "validation": [
+    14,
+    11,
+    6,
+    9
+   ],
+   "test": [
+    17,
+    8,
+    1,
+    15
+   ]
+  },
+  "class_distribution": {
+   "train": {
+    "libre": 973,
+    "obstaculo": 117,
+    "barranco": 110
+   },
+   "validation": {
+    "libre": 372,
+    "obstaculo": 61,
+    "barranco": 47
+   },
+   "test": {
+    "libre": 383,
+    "obstaculo": 47,
+    "barranco": 50
+   }
+  },
+  "total": 2160,
+  "training_samples": 1200,
+  "converged": true,
+  "iterations": 123,
+  "majority": "libre",
+  "validation": {
+   "samples": 480,
+   "labels": [
+    "libre",
+    "obstaculo",
+    "barranco"
+   ],
+   "accuracy": 0.9854166666666667,
+   "majority_baseline": 0.775,
+   "confusion_matrix": [
+    [
+     372,
+     0,
+     0
+    ],
+    [
+     0,
+     57,
+     4
+    ],
+    [
+     0,
+     3,
+     44
+    ]
+   ],
+   "macro_f1": 0.9561548499347543,
+   "barranco_recall": 0.9361702127659575,
+   "calibration_error": 0.012159420552486483
+  },
+  "test": {
+   "samples": 480,
+   "labels": [
+    "libre",
+    "obstaculo",
+    "barranco"
+   ],
+   "accuracy": 0.99375,
+   "majority_baseline": 0.7979166666666667,
+   "confusion_matrix": [
+    [
+     383,
+     0,
+     0
+    ],
+    [
+     0,
+     46,
+     1
+    ],
+    [
+     0,
+     2,
+     48
+    ]
+   ],
+   "macro_f1": 0.9793726741095162,
+   "barranco_recall": 0.96,
+   "calibration_error": 0.004060751377388182
+  },
+  "final_loss": 0.0016727835381568571,
+  "hist_last": {
+   "iteration": 123,
+   "loss": 0.0014024143326754356,
+   "train_accuracy": 1.0,
+   "validation_accuracy": 0.9875
+  }
+ },
+ "demo_cliff": {
+  "injected": {
+   "step": 1,
+   "kind": "barranco",
+   "label": "Barranco",
+   "message": "Evento aplicado: barranco",
+   "position": [
+    3,
+    0
+   ],
+   "origin": "operador"
+  },
+  "record": {
+   "step": 2,
+   "reason": "R04_VETO_BARRANCO_CONFIRMADO",
+   "action": "replanificar",
+   "position": [
+    2,
+    0
+   ],
+   "rna": {
+    "label": "barranco",
+    "confidence": 0.9997,
+    "probabilities": {
+     "libre": 0.0,
+     "obstaculo": 0.0003,
+     "barranco": 0.9997
+    },
+    "low_confidence": false
+   },
+   "fuzzy": {
+    "speed": 0.1232,
+    "caution": 0.8768,
+    "rules": [
+     [
+      1,
+      1.0
+     ],
+     [
+      3,
+      0.179
+     ]
+    ]
+   },
+   "crisp_speed": 0.1232,
+   "vetoes": [
+    "Barranco confirmado por sensor de borde"
+   ],
+   "state": "REPLANIFICACION",
+   "explanation": "El sensor de borde confirma un barranco en la siguiente celda: se detiene y replanifica."
+  },
+  "ga": {
+   "mode": "ag",
+   "reason": "R04_VETO_BARRANCO_CONFIRMADO",
+   "chosen": 0,
+   "best_fitness": 2.0258,
+   "rejected": []
+  }
+ },
+ "demo_storm": {
+  "step": 6,
+  "reason": "R11_REPLANIFICAR",
+  "crisp_speed": 0.5,
+  "sensors": {
+   "distance": 10.021541050150395,
+   "elevation_delta": 1.328713936894879,
+   "slope": 3.986141810684637,
+   "temperature_external": -62.89291761995648,
+   "visibility": 0.2,
+   "solar_power": 2.0,
+   "pressure": 610.0,
+   "oxygen_ambient": 0.13,
+   "radiation": 0.1,
+   "link_available": true,
+   "vibration": 0.0,
+   "wind_speed": 0.0
+  },
+  "fuzzy": {
+   "speed": 0.5,
+   "caution": 0.5,
+   "rules": [
+    [
+     7,
+     0.571
+    ],
+    [
+     10,
+     0.571
+    ]
+   ]
+  }
+ },
+ "demo_sensor": {
+  "step": 10,
+  "reason": "R12_DIFUSO_PARAR",
+  "nav_valid": {
+   "proximidad": false,
+   "lidar": true
+  },
+  "crisp_speed": 0.0204,
+  "explanation": "El controlador difuso recomienda velocidad casi nula: se detiene.",
+  "sensors": {
+   "distance": null,
+   "elevation_delta": 1.8969344694624253,
+   "slope": 5.690803408387276,
+   "temperature_external": -63.02351863271464,
+   "visibility": 0.2,
+   "solar_power": 2.0,
+   "pressure": 610.0,
+   "oxygen_ambient": 0.13,
+   "radiation": 0.1,
+   "link_available": true,
+   "vibration": 0.0,
+   "wind_speed": 0.0
+  }
+ },
+ "demo_summary": {
+  "policy": "hibrido",
+  "seed": 42,
+  "planet": "Marte",
+  "success": true,
+  "state": "EXITO",
+  "outcome": "Misión cumplida: objetivos alcanzables y retorno seguro",
+  "steps": 41,
+  "collisions": 0,
+  "cliffs_avoided": 1,
+  "hazards_avoided": 4,
+  "battery_left": 78.886,
+  "energy_used": 38.034,
+  "distance": 56,
+  "science": 1.0,
+  "samples": 5,
+  "instruments": 3,
+  "instruments_total": 3,
+  "events": {
+   "barranco": 1,
+   "tormenta_polvo": 1,
+   "falla_sensor": 1
+  },
+  "events_total": 3,
+  "wait_steps": 7,
+  "degraded_steps": 7,
+  "anomalies": 0,
+  "contacts": 0,
+  "link_outage_steps": 0,
+  "drone_steps": 0,
+  "drone_discoveries": 0,
+  "replans": 7,
+  "ga_runs": 7,
+  "safety_violations": 0,
+  "decision_ms": 15.77,
+  "planning_s": 0.915,
+  "health": 100.0
+ },
+ "demo_reasons": {
+  "R14_AVANCE": 28,
+  "R12_DIFUSO_PARAR": 7,
+  "R11_REPLANIFICAR": 3,
+  "R04_VETO_BARRANCO_CONFIRMADO": 1,
+  "R05_RNA_PELIGRO": 1,
+  "R15_MISION_COMPLETA": 1
+ },
+ "demo_states": {
+  "EXPLORACION": 28,
+  "ALERTA": 8,
+  "REPLANIFICACION": 4,
+  "EXITO": 1
+ },
+ "demo_steps": 41,
+ "export": {
+  "csv_rows": 41,
+  "csv_cols": [
+   "step",
+   "t",
+   "policy",
+   "state",
+   "position",
+   "moved",
+   "battery",
+   "health",
+   "action",
+   "reason",
+   "explanation",
+   "vetoes",
+   "permitted_by",
+   "sensors",
+   "nav_valid",
+   "edge_cliff",
+   "rna",
+   "rna_error",
+   "fuzzy",
+   "crisp_speed",
+   "collision",
+   "ga",
+   "route",
+   "events",
+   "science",
+   "seed",
+   "event_count",
+   "operational_label"
+  ],
+  "json_keys": [
+   "version",
+   "operational_label",
+   "config",
+   "summary",
+   "events",
+   "trace"
+  ],
+  "json_trace": 41,
+  "json_config": {
+   "planet": "Marte",
+   "mode": "rover",
+   "seed": 42,
+   "difficulty": "medium",
+   "battery": 100.0,
+   "policy": "hibrido",
+   "step_duration": 1.0,
+   "science_count": 5,
+   "thermal_limit": 70.0,
+   "weights": null,
+   "hidden_cliffs": 4,
+   "ga_population": 30,
+   "ga_generations": 30,
+   "ga_crossover": 0.85,
+   "ga_mutation": 0.25,
+   "drone": false,
+   "event_rate": 0.0
+  },
+  "sample_row": {
+   "step": 2,
+   "t": 2.0,
+   "policy": "hibrido",
+   "state": "REPLANIFICACION",
+   "position": "[2, 0]",
+   "moved": "[]",
+   "battery": 98.882,
+   "health": 100.0,
+   "action": "replanificar",
+   "reason": "R04_VETO_BARRANCO_CONFIRMADO",
+   "explanation": "El sensor de borde confirma un barranco en la siguiente celda: se detiene y replanifica.",
+   "vetoes": "[\"Barranco confirmado por sensor de borde\"]",
+   "permitted_by": "[]",
+   "sensors": "{\"distance\": 0.0, \"elevation_delta\": -8.92998956248953, \"link_available\": true, \"oxygen_ambient\": 0.13, \"pressure\": 610.0, \"radiation\": 0.1, \"slope\": 26.789968687468587, \"solar_power\": 10.0, \"temperature_external\": -62.993607979841634, \"vibration\": 0.0, \"visibility\": 1.0, \"wind_speed\": 0.0}",
+   "nav_valid": "{\"lidar\": true, \"proximidad\": true}",
+   "edge_cliff": true,
+   "rna": "{\"confidence\": 0.9997, \"label\": \"barranco\", \"low_confidence\": false, \"probabilities\": {\"barranco\": 0.9997, \"libre\": 0.0, \"obstaculo\": 0.0003}}",
+   "rna_error": NaN,
+   "fuzzy": "{\"caution\": 0.8768, \"rules\": [[1, 1.0], [3, 0.179]], \"speed\": 0.1232}",
+   "crisp_speed": 0.1232,
+   "collision": NaN,
+   "ga": "{\"best_fitness\": 2.0258, \"chosen\": 0, \"mode\": \"ag\", \"reason\": \"R04_VETO_BARRANCO_CONFIRMADO\", \"rejected\": []}",
+   "route": "[[2, 0], [2, 1], [2, 2], [2, 3], [2, 4], [2, 5], [2, 6], [2, 7], [2, 8], [2, 9], [2, 10], [2, 11]]",
+   "events": "[{\"kind\": \"barranco\", \"label\": \"Barranco\", \"message\": \"Evento aplicado: barranco\", \"origin\": \"operador\", \"position\": [3, 0], \"step\": 1}]",
+   "science": 0.0,
+   "seed": 42,
+   "event_count": 1,
+   "operational_label": "supuesto de simulación"
+  }
+ },
+ "rna_example": {
+  "step": 1,
+  "cell": [
+   1,
+   0
+  ],
+  "features": {
+   "distance": 9.73693538918102,
+   "slope": 5.559293821745266,
+   "elevation_delta": -0.2277874123473993,
+   "texture": 0.2246161505886922,
+   "visibility": 1.0,
+   "vibration": 0.5096365137348969
+  },
+  "raw": [
+   9.73693538918102,
+   5.559293821745266,
+   -0.2277874123473993,
+   0.2246161505886922,
+   1.0,
+   0.5096365137348969
+  ],
+  "normalized": [
+   0.4047312248573842,
+   -0.23589612430099835,
+   -0.044959874992227505,
+   -0.31053311648199533,
+   1.7197069191834367,
+   0.13571289426306704
+  ],
+  "probabilities": {
+   "libre": 0.9999440294312907,
+   "obstaculo": 4.16044979225927e-06,
+   "barranco": 5.181011891714244e-05
+  },
+  "confidence": 0.9999440294312907,
+  "low_confidence": false,
+  "risk": 5.4722433771723926e-05,
+  "activations": [
+   {
+    "neurons": 32,
+    "mean": 0.3172635321657251,
+    "max": 1.3018823211956159,
+    "min": 0.0,
+    "active_fraction": 0.625
+   },
+   {
+    "neurons": 16,
+    "mean": 0.8662150303124787,
+    "max": 3.2599397038030755,
+    "min": 0.0,
+    "active_fraction": 0.4375
+   }
+  ],
+  "reason": "R14_AVANCE",
+  "action": "avanzar",
+  "fuzzy": {
+   "speed": 0.8479,
+   "caution": 0.1521,
+   "rules": [
+    [
+     5,
+     0.876
+    ]
+   ]
+  },
+  "crisp": 0.8479,
+  "decision": {
+   "action": "avanzar",
+   "reason": "R14_AVANCE",
+   "state": "EXPLORACION",
+   "explanation": "Ruta segura y sensores válidos: se avanza.",
+   "speed_cap": 1.0,
+   "vetoes": [],
+   "permitted_by": [
+    "RNA: libre p=1.00"
+   ],
+   "operational_label": "supuesto de simulación"
+  },
+  "moved": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ]
+  ],
+  "battery": 98.812,
+  "route": [
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    5,
+    2
+   ]
+  ]
+ },
+ "ca06": {
+  "free": {
+   "label": "libre",
+   "confidence": 1.0,
+   "low_confidence": false,
+   "probabilities": {
+    "libre": 1.0,
+    "obstaculo": 0.0,
+    "barranco": 0.0
+   },
+   "normalized": [
+    0.473,
+    -0.535,
+    0.001,
+    -0.192,
+    1.72,
+    -0.726
+   ],
+   "layers": [
+    {
+     "neurons": 32,
+     "mean": 0.394,
+     "max": 1.543,
+     "min": 0.0,
+     "active_fraction": 0.625
+    },
+    {
+     "neurons": 16,
+     "mean": 1.159,
+     "max": 4.085,
+     "min": 0.0,
+     "active_fraction": 0.5
+    }
+   ],
+   "risk": 0.0
+  },
+  "drop": {
+   "label": "barranco",
+   "confidence": 1.0,
+   "low_confidence": false,
+   "probabilities": {
+    "libre": 0.0,
+    "obstaculo": 0.0,
+    "barranco": 1.0
+   },
+   "normalized": [
+    -2.095,
+    1.819,
+    -2.013,
+    -0.192,
+    1.72,
+    1.81
+   ],
+   "layers": [
+    {
+     "neurons": 32,
+     "mean": 0.464,
+     "max": 2.756,
+     "min": 0.0,
+     "active_fraction": 0.344
+    },
+    {
+     "neurons": 16,
+     "mean": 1.094,
+     "max": 5.138,
+     "min": 0.0,
+     "active_fraction": 0.562
+    }
+   ],
+   "risk": 1.0
+  }
+ },
+ "fuzzy_far": {
+  "speed": 0.5,
+  "reason": "INFERENCIA_MAMDANI",
+  "degrees": {
+   "distance": {
+    "cerca": 0.0,
+    "media": 0.8333333333333334,
+    "lejos": 0.0
+   },
+   "battery": {
+    "critica": 0.0,
+    "baja": 0.0,
+    "alta": 0.8
+   },
+   "slope": {
+    "plana": 0.875,
+    "media": 0.0,
+    "fuerte": 0.0
+   },
+   "temperature": {
+    "fria": 0.0,
+    "templada": 1.0,
+    "caliente": 0.0
+   }
+  },
+  "rules": [
+   [
+    7,
+    "Distancia media y terreno plano: moderado.",
+    0.833,
+    "moderada"
+   ],
+   [
+    10,
+    "Batería alta, distancia media y temperatura templada: moderado.",
+    0.8,
+    "moderada"
+   ]
+  ]
+ },
+ "fuzzy_near": {
+  "speed": 0.02035714285714285,
+  "reason": "INFERENCIA_MAMDANI",
+  "degrees": {
+   "distance": {
+    "cerca": 1.0,
+    "media": 0.0,
+    "lejos": 0.0
+   },
+   "battery": {
+    "critica": 0.0,
+    "baja": 0.0,
+    "alta": 0.8
+   },
+   "slope": {
+    "plana": 0.875,
+    "media": 0.0,
+    "fuerte": 0.0
+   },
+   "temperature": {
+    "fria": 0.0,
+    "templada": 1.0,
+    "caliente": 0.0
+   }
+  },
+  "rules": [
+   [
+    1,
+    "Barranco o riesgo cercano: parar.",
+    1.0,
+    "parar"
+   ]
+  ]
+ },
+ "fuzzy_multi": {
+  "speed": 0.36898627993037575,
+  "reason": "INFERENCIA_MAMDANI",
+  "degrees": {
+   "distance": {
+    "cerca": 0.0,
+    "media": 0.5,
+    "lejos": 0.4
+   },
+   "battery": {
+    "critica": 0.0,
+    "baja": 0.4,
+    "alta": 0.2
+   },
+   "slope": {
+    "plana": 0.0,
+    "media": 0.8333333333333334,
+    "fuerte": 0.0
+   },
+   "temperature": {
+    "fria": 0.0,
+    "templada": 1.0,
+    "caliente": 0.0
+   }
+  },
+  "rules": [
+   [
+    4,
+    "Pendiente media y distancia media: avance lento.",
+    0.5,
+    "lenta"
+   ],
+   [
+    6,
+    "Batería baja y distancia media: lento.",
+    0.4,
+    "lenta"
+   ],
+   [
+    10,
+    "Batería alta, distancia media y temperatura templada: moderado.",
+    0.2,
+    "moderada"
+   ],
+   [
+    11,
+    "Batería baja y riesgo lejano: moderado para conservar energía.",
+    0.4,
+    "moderada"
+   ],
+   [
+    12,
+    "Riesgo lejano y pendiente media: moderado.",
+    0.4,
+    "moderada"
+   ]
+  ]
+ },
+ "fuzzy_empty_rules": {
+  "speed": 0.0,
+  "reason": "SIN_REGLAS_ACTIVAS",
+  "degrees": {
+   "distance": {
+    "cerca": 0.0,
+    "media": 0.8333333333333334,
+    "lejos": 0.0
+   },
+   "battery": {
+    "critica": 0.0,
+    "baja": 0.0,
+    "alta": 0.8
+   },
+   "slope": {
+    "plana": 0.875,
+    "media": 0.0,
+    "fuerte": 0.0
+   },
+   "temperature": {
+    "fria": 0.0,
+    "templada": 1.0,
+    "caliente": 0.0
+   }
+  },
+  "rules": []
+ },
+ "fuzzy_nan": {
+  "speed": 0.0,
+  "reason": "ENTRADA_INVALIDA"
+ },
+ "fuzzy_natural_zero": null,
+ "ga_weights": {
+  "science": 3.0,
+  "distance": 1.0,
+  "energy": 1.0,
+  "predicted_risk": 2.0,
+  "time": 1.0
+ },
+ "ga_candidates": [
+  {
+   "index": 0,
+   "route": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     9,
+     8
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     7,
+     9
+    ],
+    [
+     6,
+     9
+    ],
+    [
+     5,
+     9
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     3,
+     9
+    ],
+    [
+     2,
+     9
+    ],
+    [
+     2,
+     10
+    ],
+    [
+     2,
+     11
+    ],
+    [
+     2,
+     12
+    ],
+    [
+     1,
+     12
+    ],
+    [
+     0,
+     12
+    ],
+    [
+     0,
+     11
+    ],
+    [
+     0,
+     10
+    ],
+    [
+     0,
+     9
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "fitness": 1.7114,
+   "feasible": true,
+   "components": {
+    "science": 0.75,
+    "distance": 0.055,
+    "energy": 0.2287,
+    "predicted_risk": 0.1,
+    "time": 0.055
+   },
+   "penalty": 0.0,
+   "violations": [],
+   "science_order": [
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     2,
+     11
+    ],
+    [
+     2,
+     12
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "chromosome": [
+    [
+     5,
+     1
+    ],
+    [
+     9,
+     8
+    ],
+    [
+     2,
+     12
+    ]
+   ],
+   "distance": 42
+  },
+  {
+   "index": 1,
+   "route": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     9,
+     8
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     7,
+     9
+    ],
+    [
+     6,
+     9
+    ],
+    [
+     5,
+     9
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     3,
+     9
+    ],
+    [
+     2,
+     9
+    ],
+    [
+     2,
+     10
+    ],
+    [
+     2,
+     11
+    ],
+    [
+     2,
+     12
+    ],
+    [
+     2,
+     13
+    ],
+    [
+     2,
+     14
+    ],
+    [
+     1,
+     14
+    ],
+    [
+     0,
+     14
+    ],
+    [
+     0,
+     13
+    ],
+    [
+     0,
+     12
+    ],
+    [
+     0,
+     11
+    ],
+    [
+     0,
+     10
+    ],
+    [
+     0,
+     9
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "fitness": 1.6791,
+   "feasible": true,
+   "components": {
+    "science": 0.75,
+    "distance": 0.0602,
+    "energy": 0.2505,
+    "predicted_risk": 0.1,
+    "time": 0.0602
+   },
+   "penalty": 0.0,
+   "violations": [],
+   "science_order": [
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     2,
+     11
+    ],
+    [
+     2,
+     12
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "chromosome": [
+    [
+     5,
+     1
+    ],
+    [
+     9,
+     8
+    ],
+    [
+     2,
+     14
+    ]
+   ],
+   "distance": 46
+  },
+  {
+   "index": 2,
+   "route": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     0,
+     9
+    ],
+    [
+     0,
+     10
+    ],
+    [
+     0,
+     11
+    ],
+    [
+     1,
+     11
+    ],
+    [
+     2,
+     11
+    ],
+    [
+     2,
+     12
+    ],
+    [
+     2,
+     13
+    ],
+    [
+     2,
+     14
+    ],
+    [
+     3,
+     14
+    ],
+    [
+     4,
+     14
+    ],
+    [
+     5,
+     14
+    ],
+    [
+     6,
+     14
+    ],
+    [
+     6,
+     15
+    ],
+    [
+     7,
+     15
+    ],
+    [
+     8,
+     15
+    ],
+    [
+     9,
+     15
+    ],
+    [
+     10,
+     15
+    ],
+    [
+     9,
+     15
+    ],
+    [
+     8,
+     15
+    ],
+    [
+     7,
+     15
+    ],
+    [
+     6,
+     15
+    ],
+    [
+     6,
+     14
+    ],
+    [
+     5,
+     14
+    ],
+    [
+     5,
+     13
+    ],
+    [
+     5,
+     12
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     5,
+     10
+    ],
+    [
+     5,
+     9
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "fitness": 1.6469,
+   "feasible": true,
+   "components": {
+    "science": 0.75,
+    "distance": 0.0654,
+    "energy": 0.2722,
+    "predicted_risk": 0.1,
+    "time": 0.0654
+   },
+   "penalty": 0.0,
+   "violations": [],
+   "science_order": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     11
+    ],
+    [
+     2,
+     12
+    ],
+    [
+     10,
+     15
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     5,
+     4
+    ]
+   ],
+   "chromosome": [
+    [
+     2,
+     11
+    ],
+    [
+     10,
+     15
+    ],
+    [
+     5,
+     4
+    ]
+   ],
+   "distance": 50
+  }
+ ],
+ "ga_chosen": 0,
+ "ga_rejected": [],
+ "ga_meta": {
+  "generations_run": 14,
+  "stopped_early": true,
+  "start": [
+   0,
+   0
+  ],
+  "goal": [
+   0,
+   0
+  ],
+  "battery": 100.0,
+  "energy_per_step": 0.5445,
+  "thermal_limit": 70.0,
+  "temperature": 11.7,
+  "pop": 30
+ },
+ "ga_gen5": {
+  "generation": 5,
+  "total": 15,
+  "rows": [
+   {
+    "chromosome": [
+     [
+      5,
+      1
+     ],
+     [
+      9,
+      8
+     ],
+     [
+      2,
+      12
+     ]
+    ],
+    "fitness": 1.7114,
+    "feasible": true,
+    "violations": [],
+    "components": {
+     "science": 0.75,
+     "distance": 0.055,
+     "energy": 0.2287,
+     "predicted_risk": 0.1,
+     "time": 0.055
+    }
+   },
+   {
+    "chromosome": [
+     [
+      5,
+      1
+     ],
+     [
+      9,
+      8
+     ],
+     [
+      2,
+      12
+     ]
+    ],
+    "fitness": 1.7114,
+    "feasible": true,
+    "violations": [],
+    "components": {
+     "science": 0.75,
+     "distance": 0.055,
+     "energy": 0.2287,
+     "predicted_risk": 0.1,
+     "time": 0.055
+    }
+   },
+   {
+    "chromosome": [
+     [
+      2,
+      11
+     ],
+     [
+      10,
+      15
+     ],
+     [
+      5,
+      4
+     ]
+    ],
+    "fitness": 1.6469,
+    "feasible": true,
+    "violations": [],
+    "components": {
+     "science": 0.75,
+     "distance": 0.0654,
+     "energy": 0.2722,
+     "predicted_risk": 0.1,
+     "time": 0.0654
+    }
+   },
+   {
+    "chromosome": [
+     [
+      2,
+      11
+     ],
+     [
+      10,
+      15
+     ],
+     [
+      5,
+      4
+     ]
+    ],
+    "fitness": 1.6469,
+    "feasible": true,
+    "violations": [],
+    "components": {
+     "science": 0.75,
+     "distance": 0.0654,
+     "energy": 0.2722,
+     "predicted_risk": 0.1,
+     "time": 0.0654
+    }
+   },
+   {
+    "chromosome": [
+     [
+      2,
+      12
+     ],
+     [
+      2,
+      10
+     ],
+     [
+      5,
+      4
+     ]
+    ],
+    "fitness": 1.4009,
+    "feasible": true,
+    "violations": [],
+    "components": {
+     "science": 0.625,
+     "distance": 0.0445,
+     "energy": 0.1851,
+     "predicted_risk": 0.1,
+     "time": 0.0445
+    }
+   },
+   {
+    "chromosome": [
+     [
+      2,
+      12
+     ],
+     [
+      2,
+      11
+     ],
+     [
+      5,
+      4
+     ]
+    ],
+    "fitness": 1.4009,
+    "feasible": true,
+    "violations": [],
+    "components": {
+     "science": 0.625,
+     "distance": 0.0445,
+     "energy": 0.1851,
+     "predicted_risk": 0.1,
+     "time": 0.0445
+    }
+   },
+   {
+    "chromosome": [
+     [
+      2,
+      12
+     ],
+     [
+      1,
+      11
+     ],
+     [
+      5,
+      4
+     ]
+    ],
+    "fitness": 1.3847,
+    "feasible": true,
+    "violations": [],
+    "components": {
+     "science": 0.625,
+     "distance": 0.0471,
+     "energy": 0.196,
+     "predicted_risk": 0.1,
+     "time": 0.0471
+    }
+   },
+   {
+    "chromosome": [
+     [
+      5,
+      1
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      5,
+      4
+     ]
+    ],
+    "fitness": 1.3525,
+    "feasible": true,
+    "violations": [],
+    "components": {
+     "science": 0.625,
+     "distance": 0.0524,
+     "energy": 0.2178,
+     "predicted_risk": 0.1,
+     "time": 0.0524
+    }
+   }
+  ],
+  "run": 0,
+  "runs": 1,
+  "tournaments": 56,
+  "crossovers": 24,
+  "mutations": 24,
+  "best": 1.7114
+ },
+ "ga_history": [
+  {
+   "generation": 0,
+   "best": 1.042,
+   "best_feasible": 1.042,
+   "tournaments": 0,
+   "crossovers": 0,
+   "mutations": 0
+  },
+  {
+   "generation": 1,
+   "best": 1.2074,
+   "best_feasible": 1.2074,
+   "tournaments": 56,
+   "crossovers": 23,
+   "mutations": 31
+  },
+  {
+   "generation": 2,
+   "best": 1.4009,
+   "best_feasible": 1.4009,
+   "tournaments": 56,
+   "crossovers": 26,
+   "mutations": 38
+  },
+  {
+   "generation": 3,
+   "best": 1.4009,
+   "best_feasible": 1.4009,
+   "tournaments": 56,
+   "crossovers": 24,
+   "mutations": 33
+  },
+  {
+   "generation": 4,
+   "best": 1.7114,
+   "best_feasible": 1.7114,
+   "tournaments": 56,
+   "crossovers": 24,
+   "mutations": 21
+  },
+  {
+   "generation": 5,
+   "best": 1.7114,
+   "best_feasible": 1.7114,
+   "tournaments": 56,
+   "crossovers": 24,
+   "mutations": 24
+  },
+  {
+   "generation": 6,
+   "best": 1.7114,
+   "best_feasible": 1.7114,
+   "tournaments": 56,
+   "crossovers": 24,
+   "mutations": 36
+  },
+  {
+   "generation": 7,
+   "best": 1.7114,
+   "best_feasible": 1.7114,
+   "tournaments": 56,
+   "crossovers": 24,
+   "mutations": 28
+  },
+  {
+   "generation": 8,
+   "best": 1.7114,
+   "best_feasible": 1.7114,
+   "tournaments": 56,
+   "crossovers": 25,
+   "mutations": 35
+  },
+  {
+   "generation": 9,
+   "best": 1.7114,
+   "best_feasible": 1.7114,
+   "tournaments": 56,
+   "crossovers": 26,
+   "mutations": 35
+  },
+  {
+   "generation": 10,
+   "best": 1.7114,
+   "best_feasible": 1.7114,
+   "tournaments": 56,
+   "crossovers": 23,
+   "mutations": 22
+  },
+  {
+   "generation": 11,
+   "best": 1.7114,
+   "best_feasible": 1.7114,
+   "tournaments": 56,
+   "crossovers": 26,
+   "mutations": 29
+  },
+  {
+   "generation": 12,
+   "best": 1.7114,
+   "best_feasible": 1.7114,
+   "tournaments": 56,
+   "crossovers": 23,
+   "mutations": 27
+  },
+  {
+   "generation": 13,
+   "best": 1.7114,
+   "best_feasible": 1.7114,
+   "tournaments": 56,
+   "crossovers": 23,
+   "mutations": 31
+  },
+  {
+   "generation": 14,
+   "best": 1.7114,
+   "best_feasible": 1.7114,
+   "tournaments": 56,
+   "crossovers": 23,
+   "mutations": 31
+  }
+ ],
+ "ga_verify": {
+  "components": {
+   "science": 0.75,
+   "distance": 0.055,
+   "energy": 0.2287,
+   "predicted_risk": 0.1,
+   "time": 0.055
+  },
+  "penalty": 0.0,
+  "recomputed": 1.7113,
+  "reported": 1.7114
+ },
+ "ga_curve": {
+  "mean": [
+   0.41606299825479925,
+   0.5506119546247815,
+   0.7827367539267016,
+   0.7644610715532285,
+   0.9655361116928444,
+   0.9944357905759159,
+   1.0102979493891795,
+   1.0969863525305412,
+   0.9330108307155321,
+   1.0030361116928446,
+   0.8416111518324606,
+   0.9148615532286212,
+   0.9120369144851658,
+   0.8356984310645724,
+   1.0045116335078532
+  ],
+  "best": [
+   1.0419903664921466,
+   1.2073575392670157,
+   1.4008647643979057,
+   1.4008647643979057,
+   1.7113623560209423,
+   1.7113623560209423,
+   1.7113623560209423,
+   1.7113623560209423,
+   1.7113623560209423,
+   1.7113623560209423,
+   1.7113623560209423,
+   1.7113623560209423,
+   1.7113623560209423,
+   1.7113623560209423,
+   1.7113623560209423
+  ],
+  "feasible_frac": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "C01": {
+  "step": 5,
+  "before": {
+   "reason": "R14_AVANCE",
+   "action": "avanzar",
+   "rna": {
+    "label": "libre",
+    "confidence": 1.0,
+    "probabilities": {
+     "libre": 1.0,
+     "obstaculo": 0.0,
+     "barranco": 0.0
+    },
+    "low_confidence": false
+   },
+   "moved": [
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     5
+    ]
+   ],
+   "route": [
+    [
+     5,
+     5
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     7
+    ]
+   ]
+  },
+  "after": {
+   "reason": "R05_RNA_PELIGRO",
+   "action": "replanificar",
+   "rna": {
+    "label": "barranco",
+    "confidence": 0.9,
+    "probabilities": {
+     "libre": 0.05,
+     "obstaculo": 0.05,
+     "barranco": 0.9
+    },
+    "low_confidence": false
+   },
+   "moved": [],
+   "route": [
+    [
+     5,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     5
+    ]
+   ],
+   "vetoes": [
+    "RNA: barranco p=0.90"
+   ]
+  }
+ },
+ "C02": {
+  "step": 5,
+  "before": {
+   "reason": "R14_AVANCE",
+   "speed": 0.853,
+   "moved": [
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     5
+    ]
+   ],
+   "battery": 99.752
+  },
+  "after": {
+   "reason": "R12_DIFUSO_PARAR",
+   "speed": 0.05,
+   "moved": [],
+   "battery": 95.818
+  }
+ },
+ "C02b": {
+  "before": {
+   "reason": "R14_AVANCE",
+   "speed": 0.853,
+   "moved": [
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     5
+    ]
+   ],
+   "battery": 99.752
+  },
+  "after": {
+   "reason": "R14_AVANCE",
+   "speed": 0.4,
+   "moved": [
+    [
+     5,
+     4
+    ]
+   ],
+   "battery": 95.432
+  }
+ },
+ "C03": {
+  "before": {
+   "route_len": 42,
+   "fitness": 1.7114,
+   "components": {
+    "science": 0.75,
+    "distance": 0.055,
+    "energy": 0.2287,
+    "predicted_risk": 0.1,
+    "time": 0.055
+   },
+   "science_order": [
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     2,
+     11
+    ],
+    [
+     2,
+     12
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "first": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ]
+   ]
+  },
+  "after": {
+   "route_len": 42,
+   "fitness": 1.9114,
+   "components": {
+    "science": 0.75,
+    "distance": 0.055,
+    "energy": 0.2287,
+    "predicted_risk": 0.1,
+    "time": 0.055
+   },
+   "science_order": [
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     2,
+     11
+    ],
+    [
+     2,
+     12
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "first": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ]
+   ]
+  },
+  "summary_before": {
+   "success": true,
+   "steps": 51,
+   "battery_left": 58.512,
+   "science": 1.0,
+   "collisions": 0,
+   "replans": 4,
+   "hazards_avoided": 2,
+   "cliffs_avoided": 0
+  },
+  "summary_after": {
+   "success": true,
+   "steps": 31,
+   "battery_left": 86.669,
+   "science": 1.0,
+   "collisions": 0,
+   "replans": 4,
+   "hazards_avoided": 3,
+   "cliffs_avoided": 0
+  },
+  "differs": false
+ },
+ "C03b": {
+  "mode": "voraz",
+  "route_len": 52,
+  "first": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    0,
+    2
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    2,
+    3
+   ]
+  ]
+ },
+ "edge": {
+  "bat0": {
+   "moved": [],
+   "battery": 0.0,
+   "state": "FRACASO",
+   "reason": "R00_RECURSOS_AGOTADOS"
+  },
+  "bat1": {
+   "reason": "R06_REFUGIO_INALCANZABLE",
+   "state": "MODO_SEGURO",
+   "finished": true,
+   "position": [
+    7,
+    7
+   ]
+  },
+  "bat12": {
+   "outcome": "Misión cumplida: objetivos alcanzables y retorno seguro",
+   "state": "EXITO",
+   "reasons": [
+    "R14_AVANCE",
+    "R15_MISION_COMPLETA"
+   ],
+   "min_bat": 3.545
+  },
+  "lidar": {
+   "0": {
+    "valid": false,
+    "rna": "Entrada de sensores fuera de rango físico; distancia cero requiere frenado"
+   },
+   "NaN": {
+    "valid": false,
+    "rna": "Entrada de sensores inválida: se requieren seis valores finitos"
+   },
+   "inf": {
+    "valid": false,
+    "rna": "Entrada de sensores inválida: se requieren seis valores finitos"
+   }
+  },
+  "all_sensors": {
+   "reason": "R02_SENSORES_NAVEGACION_FALLIDOS",
+   "moved": [],
+   "nav_valid": {
+    "proximidad": false,
+    "lidar": false
+   }
+  },
+  "cliff": {
+   "reason": "R04_VETO_BARRANCO_CONFIRMADO",
+   "cliff": [
+    3,
+    0
+   ],
+   "pos": [
+    2,
+    0
+   ]
+  },
+  "no_route": {
+   "reasons": [
+    "R06_REFUGIO_INALCANZABLE",
+    "R06_REFUGIO_INALCANZABLE",
+    "R06_REFUGIO_INALCANZABLE"
+   ],
+   "last": "R06_REFUGIO_INALCANZABLE",
+   "outcome": "La energía no alcanza para llegar a ningún refugio: se declara inalcanzable y se espera en modo seguro.",
+   "state": "MODO_SEGURO",
+   "finished": true
+  },
+  "repair": {
+   "input": [
+    [
+     99,
+     -5
+    ],
+    [
+     NaN,
+     3
+    ],
+    [
+     "x",
+     "y"
+    ],
+    [
+     2.6,
+     3.2
+    ]
+   ],
+   "output": [
+    [
+     11,
+     0
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     3,
+     3
+    ]
+   ]
+  },
+  "jupiter": {
+   "error": "Júpiter no tiene suelo sólido accesible y estable para ruedas; seleccione modo sonda atmosférica virtual."
+  },
+  "nan_slider": "battery: valor imposible (nan); rango permitido 0–100",
+  "impossible": "battery: valor imposible (150.0); rango permitido 0–100",
+  "same_seed": true,
+  "simultaneous": {
+   "runs": [
+    [
+     "R14_AVANCE",
+     9.697,
+     [
+      4,
+      1
+     ]
+    ],
+    [
+     "R14_AVANCE",
+     9.697,
+     [
+      4,
+      1
+     ]
+    ]
+   ],
+   "identical": true
+  },
+  "no_science": {
+   "outcome": "Misión cumplida: objetivos alcanzables y retorno seguro",
+   "science": 1.0,
+   "steps": 24,
+   "state": "EXITO"
+  }
+ },
+ "probe": {
+  "policy": "hibrido",
+  "seed": 42,
+  "planet": "Júpiter",
+  "success": true,
+  "state": "EXITO",
+  "outcome": "Misión cumplida: objetivos alcanzables y retorno seguro",
+  "steps": 43,
+  "collisions": 0,
+  "cliffs_avoided": 0,
+  "hazards_avoided": 2,
+  "battery_left": 61.652,
+  "energy_used": 48.933,
+  "distance": 80,
+  "science": 1.0,
+  "samples": 5,
+  "instruments": 3,
+  "instruments_total": 3,
+  "events": {},
+  "events_total": 0,
+  "wait_steps": 0,
+  "degraded_steps": 0,
+  "anomalies": 0,
+  "contacts": 0,
+  "link_outage_steps": 0,
+  "drone_steps": 0,
+  "drone_discoveries": 0,
+  "replans": 3,
+  "ga_runs": 3,
+  "safety_violations": 0,
+  "decision_ms": 11.978,
+  "planning_s": 0.489,
+  "health": 100.0
+ }
+}

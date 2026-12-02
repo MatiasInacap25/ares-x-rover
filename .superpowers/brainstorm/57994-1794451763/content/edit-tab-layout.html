@@ -1,0 +1,91 @@
+<style>
+ .pc{background:#0f1720;color:#d6e2ee;border:1px solid #2a3a4a;border-radius:8px;font:12px system-ui;width:300px;padding:10px}
+ .pc .hd{display:flex;align-items:center;gap:6px;margin-bottom:8px}
+ .pc .ic{background:#e07a2f;color:#000;font-weight:700;border-radius:4px;padding:1px 6px}
+ .tabs{display:flex;gap:4px;margin-bottom:8px}
+ .tabs span{flex:1;text-align:center;padding:4px;border:1px solid #2a3a4a;border-radius:4px;color:#8aa}
+ .tabs .on{background:#1f3347;color:#fff;border-color:#4a7aa0}
+ .lb{color:#7f97ad;font-size:10px;text-transform:uppercase;margin:8px 0 4px}
+ .g{display:grid;gap:4px}
+ .t{border:1px solid #2a3a4a;border-radius:4px;padding:4px 6px;background:#16222e}
+ .t.sel{border-color:#e07a2f;background:#2a1d12}
+ .row{display:flex;justify-content:space-between;align-items:center}
+ .bar{height:4px;background:#2a3a4a;border-radius:2px;position:relative;margin-top:4px}
+ .bar i{position:absolute;left:0;top:0;bottom:0;width:30%;background:#4a7aa0;border-radius:2px}
+ .eye{color:#6c8}
+ .off{color:#555}
+ .cellbox{border:1px dashed #4a7aa0;border-radius:4px;padding:6px}
+</style>
+
+<h2>¿Cómo organizamos la pestaña "Edición de mapa"?</h2>
+<p class="subtitle">Las tres tienen las mismas herramientas (todas las capas, pincel, relieve, regenerar). Cambia cómo las encontrás. Hacé clic en la que te guste.</p>
+
+<div class="cards">
+
+ <div class="card" data-choice="a" onclick="toggleSelect(this)">
+  <div class="card-image" style="display:flex;justify-content:center;padding:12px">
+   <div class="pc">
+    <div class="hd"><span class="ic">C</span><b>Control de misión</b></div>
+    <div class="tabs"><span>Principal</span><span class="on">Edición de mapa</span></div>
+    <div class="lb">Peligros (ocultos al rover)</div>
+    <div class="g" style="grid-template-columns:1fr 1fr 1fr"><div class="t sel">▲ Obstáculo</div><div class="t">⌄ Barranco</div><div class="t">✕ Limpiar</div></div>
+    <div class="lb">Relieve</div>
+    <div class="g" style="grid-template-columns:1fr 1fr 1fr"><div class="t">⬆ Subir</div><div class="t">⬇ Bajar</div><div class="t">≈ Suavizar</div></div>
+    <div class="lb">Objetivos (avisan al rover)</div>
+    <div class="g" style="grid-template-columns:1fr 1fr 1fr"><div class="t">★ Ciencia</div><div class="t">◆ Recurso</div><div class="t">⌂ Refugio</div></div>
+    <div class="lb">Pincel</div>
+    <div class="row">Tamaño <span>3×3</span></div><div class="bar"><i></i></div>
+    <div class="lb">Mapa</div>
+    <div class="g" style="grid-template-columns:1fr 1fr"><div class="t">↶ Deshacer</div><div class="t">⟳ Regenerar</div></div>
+   </div>
+  </div>
+  <div class="card-body"><h3>A · Paleta por grupos</h3><p>Botones agrupados por tipo: peligros, relieve y objetivos. Elegís una herramienta y pintás en el mapa. Es la más directa y se parece a lo que hay hoy, pero más completa.</p></div>
+ </div>
+
+ <div class="card" data-choice="b" onclick="toggleSelect(this)">
+  <div class="card-image" style="display:flex;justify-content:center;padding:12px">
+   <div class="pc">
+    <div class="hd"><span class="ic">C</span><b>Control de misión</b></div>
+    <div class="tabs"><span>Principal</span><span class="on">Edición de mapa</span></div>
+    <div class="lb">Herramienta</div>
+    <div class="g" style="grid-template-columns:repeat(5,1fr)"><div class="t sel">▲</div><div class="t">⌄</div><div class="t">⬆</div><div class="t">★</div><div class="t">⌂</div></div>
+    <div class="lb">Celda seleccionada (7, 4)</div>
+    <div class="cellbox">
+     <div class="row">Elevación <span>1.8 m</span></div><div class="bar"><i style="width:60%"></i></div>
+     <div class="row" style="margin-top:6px">Obstáculo <span>☐</span></div>
+     <div class="row">Barranco <span>☑</span></div>
+     <div class="row">Sitio científico <span>☐</span></div>
+     <div class="row">Recurso <span>☐</span></div>
+     <div class="row">Refugio <span>☐</span></div>
+     <div class="row" style="color:#7f97ad;margin-top:4px">Rover lo conoce: <span>no</span></div>
+    </div>
+    <div class="g" style="grid-template-columns:1fr 1fr;margin-top:6px"><div class="t">↶ Deshacer</div><div class="t">⟳ Regenerar</div></div>
+   </div>
+  </div>
+  <div class="card-body"><h3>B · Paleta + inspector de celda</h3><p>Herramientas con íconos y, abajo, un inspector con todo lo que tiene la celda en la que hiciste clic. Podés editar cada capa a mano y ver si el rover ya la descubrió. Es la más precisa.</p></div>
+ </div>
+
+ <div class="card" data-choice="c" onclick="toggleSelect(this)">
+  <div class="card-image" style="display:flex;justify-content:center;padding:12px">
+   <div class="pc">
+    <div class="hd"><span class="ic">C</span><b>Control de misión</b></div>
+    <div class="tabs"><span>Principal</span><span class="on">Edición de mapa</span></div>
+    <div class="lb">Capas (clic = editar, ojo = mostrar)</div>
+    <div class="g">
+     <div class="t row"><span>Elevación</span><span class="eye">👁</span></div>
+     <div class="t row sel"><span>Obstáculos</span><span class="eye">👁</span></div>
+     <div class="t row"><span>Barrancos</span><span class="eye">👁</span></div>
+     <div class="t row"><span>Sitios científicos</span><span class="eye">👁</span></div>
+     <div class="t row"><span>Recursos</span><span class="off">👁</span></div>
+     <div class="t row"><span>Refugios</span><span class="eye">👁</span></div>
+    </div>
+    <div class="lb">Pincel</div>
+    <div class="g" style="grid-template-columns:1fr 1fr"><div class="t sel">+ Agregar</div><div class="t">− Quitar</div></div>
+    <div class="row" style="margin-top:4px">Tamaño <span>1×1</span></div><div class="bar"><i style="width:10%"></i></div>
+    <div class="g" style="grid-template-columns:1fr 1fr;margin-top:6px"><div class="t">↶ Deshacer</div><div class="t">⟳ Regenerar</div></div>
+   </div>
+  </div>
+  <div class="card-body"><h3>C · Capas estilo Photoshop</h3><p>Elegís la capa que querés editar y si el pincel agrega o quita. Podés ocultar capas en el mapa para ver mejor lo que estás tocando. Es la más ordenada, pero lleva un clic más.</p></div>
+ </div>
+
+</div>

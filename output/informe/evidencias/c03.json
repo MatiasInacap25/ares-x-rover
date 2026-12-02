@@ -1,0 +1,292 @@
+{
+ "forced": {
+  "chosen_a": 0,
+  "chosen_b": 2,
+  "A": {
+   "fitness": 1.7114,
+   "dist": 42,
+   "order": [
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     2,
+     11
+    ],
+    [
+     2,
+     12
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "first": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ]
+   ]
+  },
+  "B": {
+   "fitness": 1.6469,
+   "dist": 50,
+   "order": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     11
+    ],
+    [
+     2,
+     12
+    ],
+    [
+     10,
+     15
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     5,
+     4
+    ]
+   ],
+   "first": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ]
+   ]
+  },
+  "pos_a": [
+   [
+    2,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    1
+   ]
+  ],
+  "pos_b": [
+   [
+    0,
+    2
+   ],
+   [
+    0,
+    4
+   ],
+   [
+    0,
+    6
+   ]
+  ],
+  "sum_a": {
+   "success": true,
+   "steps": 51,
+   "battery_left": 58.512,
+   "science": 1.0,
+   "distance": 96,
+   "collisions": 0,
+   "replans": 4
+  },
+  "sum_b": {
+   "success": true,
+   "steps": 53,
+   "battery_left": 51.573,
+   "science": 1.0,
+   "distance": 100,
+   "collisions": 0,
+   "replans": 4
+  }
+ },
+ "{\"science\": 0.0}": {
+  "dist": 0,
+  "fitness": -0.2,
+  "order": [],
+  "comps": {
+   "science": 0.0,
+   "distance": 0.0,
+   "energy": 0.0,
+   "predicted_risk": 0.1,
+   "time": 0.0
+  }
+ },
+ "{\"distance\": 6.0}": {
+  "dist": 44,
+  "fitness": 1.4073,
+  "order": [
+   [
+    0,
+    1
+   ],
+   [
+    5,
+    4
+   ],
+   [
+    5,
+    5
+   ],
+   [
+    8,
+    8
+   ],
+   [
+    2,
+    11
+   ],
+   [
+    2,
+    12
+   ]
+  ],
+  "comps": {
+   "science": 0.75,
+   "distance": 0.0576,
+   "energy": 0.2396,
+   "predicted_risk": 0.1,
+   "time": 0.0576
+  }
+ },
+ "{\"predicted_risk\": 10.0}": {
+  "dist": 42,
+  "fitness": 0.9114,
+  "order": [
+   [
+    5,
+    4
+   ],
+   [
+    5,
+    5
+   ],
+   [
+    8,
+    8
+   ],
+   [
+    2,
+    11
+   ],
+   [
+    2,
+    12
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "comps": {
+   "science": 0.75,
+   "distance": 0.055,
+   "energy": 0.2287,
+   "predicted_risk": 0.1,
+   "time": 0.055
+  }
+ },
+ "{\"energy\": 5.0}": {
+  "dist": 34,
+  "fitness": 0.6603,
+  "order": [
+   [
+    0,
+    1
+   ],
+   [
+    2,
+    12
+   ],
+   [
+    2,
+    11
+   ],
+   [
+    5,
+    5
+   ],
+   [
+    5,
+    4
+   ]
+  ],
+  "comps": {
+   "science": 0.625,
+   "distance": 0.0445,
+   "energy": 0.1851,
+   "predicted_risk": 0.1,
+   "time": 0.0445
+  }
+ },
+ "bat12": {
+  "science": 0.6,
+  "samples": 3,
+  "instruments": 2,
+  "steps": 49,
+  "battery_left": 3.545,
+  "distance": 48
+ },
+ "bat12_first_plan": null
+}

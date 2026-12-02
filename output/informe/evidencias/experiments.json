@@ -1,0 +1,1226 @@
+{
+ "estandar": {
+  "label": "Estándar (peligros ocultos)",
+  "records": [
+   {
+    "policy": "hibrido",
+    "label": "Híbrido completo",
+    "n": 20,
+    "success": {
+     "media": 1.0,
+     "mediana": 1.0,
+     "desv": 0.0
+    },
+    "collisions": {
+     "media": 0.0,
+     "mediana": 0.0,
+     "desv": 0.0
+    },
+    "cliffs_avoided": {
+     "media": 0.55,
+     "mediana": 0.0,
+     "desv": 0.8256
+    },
+    "hazards_avoided": {
+     "media": 2.5,
+     "mediana": 2.5,
+     "desv": 1.6059
+    },
+    "battery_left": {
+     "media": 73.8928,
+     "mediana": 71.351,
+     "desv": 14.9199
+    },
+    "distance": {
+     "media": 68.4,
+     "mediana": 76.0,
+     "desv": 29.4483
+    },
+    "science": {
+     "media": 0.9,
+     "mediana": 1.0,
+     "desv": 0.3078
+    },
+    "replans": {
+     "media": 4.45,
+     "mediana": 4.5,
+     "desv": 1.7911
+    },
+    "safety_violations": {
+     "media": 0.0,
+     "mediana": 0.0,
+     "desv": 0.0
+    },
+    "decision_ms": {
+     "media": 20.8875,
+     "mediana": 16.701,
+     "desv": 13.7377
+    },
+    "steps": {
+     "media": 38.3,
+     "mediana": 42.5,
+     "desv": 15.5025
+    },
+    "iqr": {
+     "battery_left": 24.841249999999995,
+     "distance": 40.0,
+     "steps": 19.0,
+     "science": 0.0
+    },
+    "wall_s_mean": 0.6647000000000001
+   },
+   {
+    "policy": "sin_rna",
+    "label": "Ablación: sin RNA",
+    "n": 20,
+    "success": {
+     "media": 0.4,
+     "mediana": 0.0,
+     "desv": 0.5026
+    },
+    "collisions": {
+     "media": 1.1,
+     "mediana": 1.0,
+     "desv": 1.1653
+    },
+    "cliffs_avoided": {
+     "media": 0.35,
+     "mediana": 0.0,
+     "desv": 0.5871
+    },
+    "hazards_avoided": {
+     "media": 0.0,
+     "mediana": 0.0,
+     "desv": 0.0
+    },
+    "battery_left": {
+     "media": 88.7292,
+     "mediana": 90.78,
+     "desv": 9.785
+    },
+    "distance": {
+     "media": 33.4,
+     "mediana": 29.5,
+     "desv": 26.2767
+    },
+    "science": {
+     "media": 0.49,
+     "mediana": 0.4,
+     "desv": 0.4179
+    },
+    "replans": {
+     "media": 2.65,
+     "mediana": 3.0,
+     "desv": 1.3485
+    },
+    "safety_violations": {
+     "media": 0.4,
+     "mediana": 0.0,
+     "desv": 0.5026
+    },
+    "decision_ms": {
+     "media": 28.7675,
+     "mediana": 21.848,
+     "desv": 21.9496
+    },
+    "steps": {
+     "media": 18.9,
+     "mediana": 17.0,
+     "desv": 13.7148
+    },
+    "iqr": {
+     "battery_left": 8.765500000000003,
+     "distance": 36.75,
+     "steps": 18.0,
+     "science": 0.85
+    },
+    "wall_s_mean": 0.35875
+   },
+   {
+    "policy": "sin_difuso",
+    "label": "Ablación: sin difuso",
+    "n": 20,
+    "success": {
+     "media": 1.0,
+     "mediana": 1.0,
+     "desv": 0.0
+    },
+    "collisions": {
+     "media": 0.0,
+     "mediana": 0.0,
+     "desv": 0.0
+    },
+    "cliffs_avoided": {
+     "media": 0.05,
+     "mediana": 0.0,
+     "desv": 0.2236
+    },
+    "hazards_avoided": {
+     "media": 3.1,
+     "mediana": 3.0,
+     "desv": 1.8035
+    },
+    "battery_left": {
+     "media": 80.4562,
+     "mediana": 79.1525,
+     "desv": 9.4536
+    },
+    "distance": {
+     "media": 69.8,
+     "mediana": 75.0,
+     "desv": 28.5502
+    },
+    "science": {
+     "media": 0.9,
+     "mediana": 1.0,
+     "desv": 0.3078
+    },
+    "replans": {
+     "media": 4.6,
+     "mediana": 4.5,
+     "desv": 1.875
+    },
+    "safety_violations": {
+     "media": 0.0,
+     "mediana": 0.0,
+     "desv": 0.0
+    },
+    "decision_ms": {
+     "media": 15.29,
+     "mediana": 8.911,
+     "desv": 21.076
+    },
+    "steps": {
+     "media": 74.0,
+     "mediana": 79.5,
+     "desv": 29.2683
+    },
+    "iqr": {
+     "battery_left": 6.559499999999986,
+     "distance": 21.0,
+     "steps": 23.75,
+     "science": 0.0
+    },
+    "wall_s_mean": 0.7047500000000001
+   },
+   {
+    "policy": "sin_ag",
+    "label": "Ablación: sin AG",
+    "n": 20,
+    "success": {
+     "media": 1.0,
+     "mediana": 1.0,
+     "desv": 0.0
+    },
+    "collisions": {
+     "media": 0.0,
+     "mediana": 0.0,
+     "desv": 0.0
+    },
+    "cliffs_avoided": {
+     "media": 0.6,
+     "mediana": 0.0,
+     "desv": 0.9947
+    },
+    "hazards_avoided": {
+     "media": 2.2,
+     "mediana": 2.0,
+     "desv": 1.8238
+    },
+    "battery_left": {
+     "media": 82.1528,
+     "mediana": 81.383,
+     "desv": 8.1277
+    },
+    "distance": {
+     "media": 54.8,
+     "mediana": 61.0,
+     "desv": 20.2032
+    },
+    "science": {
+     "media": 0.9,
+     "mediana": 1.0,
+     "desv": 0.3078
+    },
+    "replans": {
+     "media": 3.9,
+     "mediana": 3.0,
+     "desv": 1.9708
+    },
+    "safety_violations": {
+     "media": 0.0,
+     "mediana": 0.0,
+     "desv": 0.0
+    },
+    "decision_ms": {
+     "media": 0.8398,
+     "mediana": 0.8275,
+     "desv": 0.2518
+    },
+    "steps": {
+     "media": 31.2,
+     "mediana": 34.5,
+     "desv": 11.0435
+    },
+    "iqr": {
+     "battery_left": 9.501499999999993,
+     "distance": 12.5,
+     "steps": 7.75,
+     "science": 0.0
+    },
+    "wall_s_mean": 0.028750000000000005
+   },
+   {
+    "policy": "control",
+    "label": "Control: ruta más corta sin riesgos",
+    "n": 20,
+    "success": {
+     "media": 0.8,
+     "mediana": 1.0,
+     "desv": 0.4104
+    },
+    "collisions": {
+     "media": 1.25,
+     "mediana": 1.0,
+     "desv": 1.118
+    },
+    "cliffs_avoided": {
+     "media": 1.2,
+     "mediana": 1.0,
+     "desv": 1.3219
+    },
+    "hazards_avoided": {
+     "media": 0.0,
+     "mediana": 0.0,
+     "desv": 0.0
+    },
+    "battery_left": {
+     "media": 86.9314,
+     "mediana": 86.306,
+     "desv": 6.2787
+    },
+    "distance": {
+     "media": 49.75,
+     "mediana": 55.0,
+     "desv": 21.6111
+    },
+    "science": {
+     "media": 0.85,
+     "mediana": 1.0,
+     "desv": 0.3426
+    },
+    "replans": {
+     "media": 3.55,
+     "mediana": 3.5,
+     "desv": 1.5381
+    },
+    "safety_violations": {
+     "media": 0.0,
+     "mediana": 0.0,
+     "desv": 0.0
+    },
+    "decision_ms": {
+     "media": 0.2357,
+     "mediana": 0.1875,
+     "desv": 0.1859
+    },
+    "steps": {
+     "media": 53.25,
+     "mediana": 58.0,
+     "desv": 22.0499
+    },
+    "iqr": {
+     "battery_left": 7.216750000000005,
+     "distance": 21.0,
+     "steps": 22.25,
+     "science": 0.0
+    },
+    "wall_s_mean": 0.013050000000000003
+   },
+   {
+    "policy": "ag_puro",
+    "label": "AG puro con riesgos fijos",
+    "n": 20,
+    "success": {
+     "media": 0.7,
+     "mediana": 1.0,
+     "desv": 0.4702
+    },
+    "collisions": {
+     "media": 1.55,
+     "mediana": 1.0,
+     "desv": 1.099
+    },
+    "cliffs_avoided": {
+     "media": 1.2,
+     "mediana": 1.0,
+     "desv": 1.2397
+    },
+    "hazards_avoided": {
+     "media": 0.0,
+     "mediana": 0.0,
+     "desv": 0.0
+    },
+    "battery_left": {
+     "media": 84.741,
+     "mediana": 83.6615,
+     "desv": 10.1583
+    },
+    "distance": {
+     "media": 56.3,
+     "mediana": 52.0,
+     "desv": 31.6246
+    },
+    "science": {
+     "media": 0.77,
+     "mediana": 1.0,
+     "desv": 0.3962
+    },
+    "replans": {
+     "media": 4.05,
+     "mediana": 4.0,
+     "desv": 1.4318
+    },
+    "safety_violations": {
+     "media": 0.0,
+     "mediana": 0.0,
+     "desv": 0.0
+    },
+    "decision_ms": {
+     "media": 14.7026,
+     "mediana": 6.9125,
+     "desv": 15.3402
+    },
+    "steps": {
+     "media": 60.1,
+     "mediana": 57.5,
+     "desv": 32.0984
+    },
+    "iqr": {
+     "battery_left": 13.65625,
+     "distance": 40.5,
+     "steps": 40.75,
+     "science": 0.29999999999999993
+    },
+    "wall_s_mean": 0.5142500000000001
+   }
+  ],
+  "elapsed_s": 46.3
+ },
+ "eventos": {
+  "label": "Con eventos (barranco, tormenta, sismo, falla de sensor)",
+  "records": [
+   {
+    "policy": "hibrido",
+    "label": "Híbrido completo",
+    "n": 20,
+    "success": {
+     "media": 0.95,
+     "mediana": 1.0,
+     "desv": 0.2236
+    },
+    "collisions": {
+     "media": 0.0,
+     "mediana": 0.0,
+     "desv": 0.0
+    },
+    "cliffs_avoided": {
+     "media": 1.45,
+     "mediana": 1.0,
+     "desv": 0.887
+    },
+    "hazards_avoided": {
+     "media": 4.1,
+     "mediana": 4.0,
+     "desv": 2.511
+    },
+    "battery_left": {
+     "media": 68.154,
+     "mediana": 65.612,
+     "desv": 16.6244
+    },
+    "distance": {
+     "media": 66.85,
+     "mediana": 65.0,
+     "desv": 32.5759
+    },
+    "science": {
+     "media": 0.82,
+     "mediana": 1.0,
+     "desv": 0.3365
+    },
+    "replans": {
+     "media": 8.95,
+     "mediana": 8.5,
+     "desv": 3.3321
+    },
+    "safety_violations": {
+     "media": 0.0,
+     "mediana": 0.0,
+     "desv": 0.0
+    },
+    "decision_ms": {
+     "media": 24.6562,
+     "mediana": 20.5235,
+     "desv": 14.4069
+    },
+    "steps": {
+     "media": 48.1,
+     "mediana": 48.5,
+     "desv": 21.4351
+    },
+    "iqr": {
+     "battery_left": 17.686999999999998,
+     "distance": 24.0,
+     "steps": 14.25,
+     "science": 0.19999999999999996
+    },
+    "wall_s_mean": 1.2378999999999998
+   },
+   {
+    "policy": "sin_rna",
+    "label": "Ablación: sin RNA",
+    "n": 20,
+    "success": {
+     "media": 0.3,
+     "mediana": 0.0,
+     "desv": 0.4702
+    },
+    "collisions": {
+     "media": 1.35,
+     "mediana": 1.5,
+     "desv": 1.1821
+    },
+    "cliffs_avoided": {
+     "media": 1.25,
+     "mediana": 1.0,
+     "desv": 0.7864
+    },
+    "hazards_avoided": {
+     "media": 0.0,
+     "mediana": 0.0,
+     "desv": 0.0
+    },
+    "battery_left": {
+     "media": 84.2553,
+     "mediana": 86.79,
+     "desv": 12.3555
+    },
+    "distance": {
+     "media": 31.55,
+     "mediana": 21.0,
+     "desv": 24.5067
+    },
+    "science": {
+     "media": 0.48,
+     "mediana": 0.5,
+     "desv": 0.3518
+    },
+    "replans": {
+     "media": 5.05,
+     "mediana": 5.5,
+     "desv": 2.305
+    },
+    "safety_violations": {
+     "media": 0.5,
+     "mediana": 0.5,
+     "desv": 0.513
+    },
+    "decision_ms": {
+     "media": 33.962,
+     "mediana": 29.209,
+     "desv": 21.4483
+    },
+    "steps": {
+     "media": 22.85,
+     "mediana": 15.0,
+     "desv": 17.0241
+    },
+    "iqr": {
+     "battery_left": 14.105999999999995,
+     "distance": 31.25,
+     "steps": 26.75,
+     "science": 0.6000000000000001
+    },
+    "wall_s_mean": 0.6594999999999999
+   },
+   {
+    "policy": "sin_difuso",
+    "label": "Ablación: sin difuso",
+    "n": 20,
+    "success": {
+     "media": 1.0,
+     "mediana": 1.0,
+     "desv": 0.0
+    },
+    "collisions": {
+     "media": 0.15,
+     "mediana": 0.0,
+     "desv": 0.3663
+    },
+    "cliffs_avoided": {
+     "media": 1.15,
+     "mediana": 1.0,
+     "desv": 0.4894
+    },
+    "hazards_avoided": {
+     "media": 4.3,
+     "mediana": 4.0,
+     "desv": 2.2029
+    },
+    "battery_left": {
+     "media": 74.0616,
+     "mediana": 72.4285,
+     "desv": 11.325
+    },
+    "distance": {
+     "media": 77.5,
+     "mediana": 84.0,
+     "desv": 28.5058
+    },
+    "science": {
+     "media": 0.88,
+     "mediana": 1.0,
+     "desv": 0.3139
+    },
+    "replans": {
+     "media": 9.6,
+     "mediana": 9.0,
+     "desv": 3.1855
+    },
+    "safety_violations": {
+     "media": 0.0,
+     "mediana": 0.0,
+     "desv": 0.0
+    },
+    "decision_ms": {
+     "media": 17.9087,
+     "mediana": 12.4805,
+     "desv": 15.7201
+    },
+    "steps": {
+     "media": 85.7,
+     "mediana": 94.5,
+     "desv": 29.9703
+    },
+    "iqr": {
+     "battery_left": 11.329000000000008,
+     "distance": 19.5,
+     "steps": 22.75,
+     "science": 0.0
+    },
+    "wall_s_mean": 1.4378499999999999
+   },
+   {
+    "policy": "sin_ag",
+    "label": "Ablación: sin AG",
+    "n": 20,
+    "success": {
+     "media": 1.0,
+     "mediana": 1.0,
+     "desv": 0.0
+    },
+    "collisions": {
+     "media": 0.0,
+     "mediana": 0.0,
+     "desv": 0.0
+    },
+    "cliffs_avoided": {
+     "media": 1.75,
+     "mediana": 2.0,
+     "desv": 0.9665
+    },
+    "hazards_avoided": {
+     "media": 4.0,
+     "mediana": 4.0,
+     "desv": 2.4495
+    },
+    "battery_left": {
+     "media": 65.6745,
+     "mediana": 63.768,
+     "desv": 16.3824
+    },
+    "distance": {
+     "media": 70.1,
+     "mediana": 76.0,
+     "desv": 30.1957
+    },
+    "science": {
+     "media": 0.82,
+     "mediana": 1.0,
+     "desv": 0.3037
+    },
+    "replans": {
+     "media": 9.75,
+     "mediana": 10.0,
+     "desv": 3.9186
+    },
+    "safety_violations": {
+     "media": 0.0,
+     "mediana": 0.0,
+     "desv": 0.0
+    },
+    "decision_ms": {
+     "media": 0.7954,
+     "mediana": 0.7765,
+     "desv": 0.2334
+    },
+    "steps": {
+     "media": 49.75,
+     "mediana": 52.5,
+     "desv": 20.1961
+    },
+    "iqr": {
+     "battery_left": 20.36075000000001,
+     "distance": 30.0,
+     "steps": 16.5,
+     "science": 0.19999999999999996
+    },
+    "wall_s_mean": 0.046650000000000004
+   },
+   {
+    "policy": "control",
+    "label": "Control: ruta más corta sin riesgos",
+    "n": 20,
+    "success": {
+     "media": 0.65,
+     "mediana": 1.0,
+     "desv": 0.4894
+    },
+    "collisions": {
+     "media": 1.75,
+     "mediana": 2.0,
+     "desv": 1.0195
+    },
+    "cliffs_avoided": {
+     "media": 2.3,
+     "mediana": 2.0,
+     "desv": 1.1743
+    },
+    "hazards_avoided": {
+     "media": 0.0,
+     "mediana": 0.0,
+     "desv": 0.0
+    },
+    "battery_left": {
+     "media": 85.6814,
+     "mediana": 83.8,
+     "desv": 8.7469
+    },
+    "distance": {
+     "media": 48.3,
+     "mediana": 52.0,
+     "desv": 23.6957
+    },
+    "science": {
+     "media": 0.76,
+     "mediana": 0.8,
+     "desv": 0.3283
+    },
+    "replans": {
+     "media": 7.3,
+     "mediana": 8.0,
+     "desv": 1.9222
+    },
+    "safety_violations": {
+     "media": 0.0,
+     "mediana": 0.0,
+     "desv": 0.0
+    },
+    "decision_ms": {
+     "media": 0.3225,
+     "mediana": 0.248,
+     "desv": 0.2645
+    },
+    "steps": {
+     "media": 55.2,
+     "mediana": 59.5,
+     "desv": 24.8503
+    },
+    "iqr": {
+     "battery_left": 12.421500000000009,
+     "distance": 32.5,
+     "steps": 35.0,
+     "science": 0.25
+    },
+    "wall_s_mean": 0.021700000000000004
+   },
+   {
+    "policy": "ag_puro",
+    "label": "AG puro con riesgos fijos",
+    "n": 20,
+    "success": {
+     "media": 0.65,
+     "mediana": 1.0,
+     "desv": 0.4894
+    },
+    "collisions": {
+     "media": 1.95,
+     "mediana": 2.0,
+     "desv": 0.9445
+    },
+    "cliffs_avoided": {
+     "media": 2.05,
+     "mediana": 2.0,
+     "desv": 1.191
+    },
+    "hazards_avoided": {
+     "media": 0.0,
+     "mediana": 0.0,
+     "desv": 0.0
+    },
+    "battery_left": {
+     "media": 82.7683,
+     "mediana": 81.4665,
+     "desv": 9.1728
+    },
+    "distance": {
+     "media": 53.1,
+     "mediana": 53.0,
+     "desv": 28.3157
+    },
+    "science": {
+     "media": 0.73,
+     "mediana": 0.9,
+     "desv": 0.3629
+    },
+    "replans": {
+     "media": 7.2,
+     "mediana": 7.0,
+     "desv": 1.9358
+    },
+    "safety_violations": {
+     "media": 0.0,
+     "mediana": 0.0,
+     "desv": 0.0
+    },
+    "decision_ms": {
+     "media": 18.0712,
+     "mediana": 11.1555,
+     "desv": 15.9677
+    },
+    "steps": {
+     "media": 59.95,
+     "mediana": 59.5,
+     "desv": 29.4287
+    },
+    "iqr": {
+     "battery_left": 14.870999999999995,
+     "distance": 39.25,
+     "steps": 39.5,
+     "science": 0.44999999999999996
+    },
+    "wall_s_mean": 0.983
+   }
+  ],
+  "elapsed_s": 87.8
+ },
+ "bateria_baja": {
+  "label": "Batería inicial 25 %",
+  "records": [
+   {
+    "policy": "hibrido",
+    "label": "Híbrido completo",
+    "n": 20,
+    "success": {
+     "media": 1.0,
+     "mediana": 1.0,
+     "desv": 0.0
+    },
+    "collisions": {
+     "media": 0.0,
+     "mediana": 0.0,
+     "desv": 0.0
+    },
+    "cliffs_avoided": {
+     "media": 0.0,
+     "mediana": 0.0,
+     "desv": 0.0
+    },
+    "hazards_avoided": {
+     "media": 1.95,
+     "mediana": 2.0,
+     "desv": 1.4681
+    },
+    "battery_left": {
+     "media": 15.3016,
+     "mediana": 14.077,
+     "desv": 6.2517
+    },
+    "distance": {
+     "media": 47.2,
+     "mediana": 51.0,
+     "desv": 18.1503
+    },
+    "science": {
+     "media": 0.79,
+     "mediana": 0.8,
+     "desv": 0.2936
+    },
+    "replans": {
+     "media": 4.55,
+     "mediana": 5.0,
+     "desv": 1.905
+    },
+    "safety_violations": {
+     "media": 0.0,
+     "mediana": 0.0,
+     "desv": 0.0
+    },
+    "decision_ms": {
+     "media": 15.9974,
+     "mediana": 10.7025,
+     "desv": 17.5264
+    },
+    "steps": {
+     "media": 50.2,
+     "mediana": 53.5,
+     "desv": 18.475
+    },
+    "iqr": {
+     "battery_left": 7.365500000000001,
+     "distance": 17.0,
+     "steps": 19.0,
+     "science": 0.19999999999999996
+    },
+    "wall_s_mean": 0.5775
+   },
+   {
+    "policy": "sin_rna",
+    "label": "Ablación: sin RNA",
+    "n": 20,
+    "success": {
+     "media": 0.95,
+     "mediana": 1.0,
+     "desv": 0.2236
+    },
+    "collisions": {
+     "media": 1.15,
+     "mediana": 1.0,
+     "desv": 0.9333
+    },
+    "cliffs_avoided": {
+     "media": 0.65,
+     "mediana": 0.0,
+     "desv": 0.9333
+    },
+    "hazards_avoided": {
+     "media": 0.0,
+     "mediana": 0.0,
+     "desv": 0.0
+    },
+    "battery_left": {
+     "media": 15.6472,
+     "mediana": 16.5525,
+     "desv": 6.2049
+    },
+    "distance": {
+     "media": 43.65,
+     "mediana": 45.0,
+     "desv": 16.712
+    },
+    "science": {
+     "media": 0.76,
+     "mediana": 0.8,
+     "desv": 0.3152
+    },
+    "replans": {
+     "media": 3.6,
+     "mediana": 3.5,
+     "desv": 1.3139
+    },
+    "safety_violations": {
+     "media": 0.0,
+     "mediana": 0.0,
+     "desv": 0.0
+    },
+    "decision_ms": {
+     "media": 13.2214,
+     "mediana": 8.0315,
+     "desv": 13.4603
+    },
+    "steps": {
+     "media": 46.5,
+     "mediana": 48.5,
+     "desv": 16.8038
+    },
+    "iqr": {
+     "battery_left": 7.1854999999999976,
+     "distance": 10.25,
+     "steps": 11.75,
+     "science": 0.4
+    },
+    "wall_s_mean": 0.4419500000000001
+   },
+   {
+    "policy": "sin_difuso",
+    "label": "Ablación: sin difuso",
+    "n": 20,
+    "success": {
+     "media": 1.0,
+     "mediana": 1.0,
+     "desv": 0.0
+    },
+    "collisions": {
+     "media": 0.0,
+     "mediana": 0.0,
+     "desv": 0.0
+    },
+    "cliffs_avoided": {
+     "media": 0.0,
+     "mediana": 0.0,
+     "desv": 0.0
+    },
+    "hazards_avoided": {
+     "media": 1.95,
+     "mediana": 2.0,
+     "desv": 1.4681
+    },
+    "battery_left": {
+     "media": 14.623,
+     "mediana": 13.5745,
+     "desv": 6.8687
+    },
+    "distance": {
+     "media": 47.3,
+     "mediana": 51.0,
+     "desv": 18.276
+    },
+    "science": {
+     "media": 0.79,
+     "mediana": 0.8,
+     "desv": 0.2936
+    },
+    "replans": {
+     "media": 4.55,
+     "mediana": 5.0,
+     "desv": 1.905
+    },
+    "safety_violations": {
+     "media": 0.0,
+     "mediana": 0.0,
+     "desv": 0.0
+    },
+    "decision_ms": {
+     "media": 20.9492,
+     "mediana": 12.042,
+     "desv": 26.9868
+    },
+    "steps": {
+     "media": 50.3,
+     "mediana": 53.5,
+     "desv": 18.5985
+    },
+    "iqr": {
+     "battery_left": 8.296249999999999,
+     "distance": 17.0,
+     "steps": 19.0,
+     "science": 0.19999999999999996
+    },
+    "wall_s_mean": 0.72685
+   },
+   {
+    "policy": "sin_ag",
+    "label": "Ablación: sin AG",
+    "n": 20,
+    "success": {
+     "media": 1.0,
+     "mediana": 1.0,
+     "desv": 0.0
+    },
+    "collisions": {
+     "media": 0.0,
+     "mediana": 0.0,
+     "desv": 0.0
+    },
+    "cliffs_avoided": {
+     "media": 0.1,
+     "mediana": 0.0,
+     "desv": 0.3078
+    },
+    "hazards_avoided": {
+     "media": 2.7,
+     "mediana": 2.0,
+     "desv": 1.7502
+    },
+    "battery_left": {
+     "media": 14.3135,
+     "mediana": 12.121,
+     "desv": 6.2236
+    },
+    "distance": {
+     "media": 53.6,
+     "mediana": 57.0,
+     "desv": 20.4023
+    },
+    "science": {
+     "media": 0.89,
+     "mediana": 1.0,
+     "desv": 0.3076
+    },
+    "replans": {
+     "media": 4.3,
+     "mediana": 4.0,
+     "desv": 1.8666
+    },
+    "safety_violations": {
+     "media": 0.0,
+     "mediana": 0.0,
+     "desv": 0.0
+    },
+    "decision_ms": {
+     "media": 1.2868,
+     "mediana": 1.238,
+     "desv": 0.5082
+    },
+    "steps": {
+     "media": 57.45,
+     "mediana": 62.5,
+     "desv": 21.1647
+    },
+    "iqr": {
+     "battery_left": 5.893999999999997,
+     "distance": 13.0,
+     "steps": 14.5,
+     "science": 0.0
+    },
+    "wall_s_mean": 0.0784
+   },
+   {
+    "policy": "control",
+    "label": "Control: ruta más corta sin riesgos",
+    "n": 20,
+    "success": {
+     "media": 0.75,
+     "mediana": 1.0,
+     "desv": 0.4443
+    },
+    "collisions": {
+     "media": 1.4,
+     "mediana": 1.0,
+     "desv": 1.1425
+    },
+    "cliffs_avoided": {
+     "media": 1.15,
+     "mediana": 1.0,
+     "desv": 1.1821
+    },
+    "hazards_avoided": {
+     "media": 0.0,
+     "mediana": 0.0,
+     "desv": 0.0
+    },
+    "battery_left": {
+     "media": 19.0881,
+     "mediana": 15.922,
+     "desv": 16.8906
+    },
+    "distance": {
+     "media": 50.5,
+     "mediana": 54.0,
+     "desv": 23.4801
+    },
+    "science": {
+     "media": 0.83,
+     "mediana": 1.0,
+     "desv": 0.345
+    },
+    "replans": {
+     "media": 3.85,
+     "mediana": 4.0,
+     "desv": 1.4609
+    },
+    "safety_violations": {
+     "media": 0.0,
+     "mediana": 0.0,
+     "desv": 0.0
+    },
+    "decision_ms": {
+     "media": 0.4082,
+     "mediana": 0.3145,
+     "desv": 0.323
+    },
+    "steps": {
+     "media": 54.9,
+     "mediana": 56.5,
+     "desv": 25.7721
+    },
+    "iqr": {
+     "battery_left": 10.32475,
+     "distance": 19.5,
+     "steps": 20.75,
+     "science": 0.050000000000000044
+    },
+    "wall_s_mean": 0.022500000000000003
+   },
+   {
+    "policy": "ag_puro",
+    "label": "AG puro con riesgos fijos",
+    "n": 20,
+    "success": {
+     "media": 0.95,
+     "mediana": 1.0,
+     "desv": 0.2236
+    },
+    "collisions": {
+     "media": 1.2,
+     "mediana": 1.0,
+     "desv": 0.9515
+    },
+    "cliffs_avoided": {
+     "media": 0.7,
+     "mediana": 0.5,
+     "desv": 0.9234
+    },
+    "hazards_avoided": {
+     "media": 0.0,
+     "mediana": 0.0,
+     "desv": 0.0
+    },
+    "battery_left": {
+     "media": 18.8086,
+     "mediana": 16.6895,
+     "desv": 15.1979
+    },
+    "distance": {
+     "media": 45.25,
+     "mediana": 45.0,
+     "desv": 20.3104
+    },
+    "science": {
+     "media": 0.77,
+     "mediana": 0.9,
+     "desv": 0.3197
+    },
+    "replans": {
+     "media": 3.75,
+     "mediana": 3.5,
+     "desv": 1.5174
+    },
+    "safety_violations": {
+     "media": 0.0,
+     "mediana": 0.0,
+     "desv": 0.0
+    },
+    "decision_ms": {
+     "media": 21.7524,
+     "mediana": 13.702,
+     "desv": 22.1866
+    },
+    "steps": {
+     "media": 48.95,
+     "mediana": 48.5,
+     "desv": 22.8829
+    },
+    "iqr": {
+     "battery_left": 6.6792500000000015,
+     "distance": 10.25,
+     "steps": 11.75,
+     "science": 0.4
+    },
+    "wall_s_mean": 0.7455
+   }
+  ],
+  "elapsed_s": 52.0
+ }
+}
